@@ -1,97 +1,82 @@
-# WHH + C.R.E.A.T.E. — Content Week Readiness
-Reviewed November 8, 2026 · Proposed work plan for November 9–13 · All times Eastern
+# AI Integration in Finance | GreenThreads Portfolio
 
-## Decision for this week
-Use the week to bring attention to the work already built. Finish a bounded readiness review, fix issues that block a visitor or inquiry, then record and publish content. Each review block ends with three lists: confirmed ready, essential fix, and later.
+**Siobhan Alexander — Applied AI Integration in Business (AI.205), Fall 2026**
 
-City Council story: published November 8, 2026. Siri confirmed she added the approved final image. The two AI stories reserved for C.R.E.A.T.E. remain queued.
+## Start here
 
-## Current position
-| Area | Confirmed in this review | What still needs checking |
+This portfolio demonstrates how I use AI as an analyst: to expand analytical coverage, speed research and data work, surface exceptions, and communicate decisions while keeping evidence verification, judgment, and consequential decisions with people.
+
+### The executive story
+
+GreenThreads' Denver launch has a fixed **$450,000 budget**. Finance analysis found **$134,818.79** in recorded transactions across 55 rows. Within that total, **$3,962.30** was recorded to Launch Event; **$1,712.01 (43.2%)** is confirmed to conflict with the Finance coding policy, while **$2,250.29** requires invoice-level verification. Six transactions totaling **$65,461.90** exceed the documented $5,000 CFO-approval threshold, but the available transaction data does not establish whether the approvals occurred.
+
+The recommendation is to continue Denver launch planning while using a **human-supervised Finance Exception Analyst** to screen transactions and require source verification before affected budget-line totals are used for additional spending decisions.
+
+These findings are reporting/control findings, not demonstrated financial losses or realized savings.
+
+## Portfolio deliverables
+
+| Assignment | Deliverable | What it demonstrates |
 | --- | --- | --- |
-| WHH Media Network | Homepage and story links are accessible. Navigation includes Stories, Community Spotlight, WHH Sports, Events, Resources, and About. | Check the exact destination used in each promotional post on a phone. |
-| WHH Sports | Sports page is active, includes recent stories, and offers coverage, contributor, and sponsorship paths. | Test the coverage-request destination and receipt. Choose one next action for the first sports video. |
-| Community Spotlight | Public section exists. The November 8 materials contain the questionnaire reference, invitation template, and researched contacts. | Confirm the live questionnaire opens without owner access and that a test response reaches the monitored inbox. Keep unsolicited nominations separate from invitations to selected subjects. |
-| WHH sponsorship / paid work | Sponsorship packages and a separate Hire Us page are visible. Hire Us contains an inquiry form. | Test package inquiry buttons and the actual form destination. Confirm receipt before directing sponsor traffic. |
-| C.R.E.A.T.E. Solutions | Site is marked launched. Published About and Contact content explains the business, founder, process, and complimentary consultation versus paid discovery. Contact page includes a phone number and inquiry path. | Check the public homepage and phone layout; verify form receipt and the displayed contact details. |
-| C.R.E.A.T.E. blog | A Blog page exists. The only published post returned in this review was “Hello World!” | Replace the starter post before promoting the blog, or promote the service/contact destination while the blog is prepared. |
+| **HW #1** | [Functional Brief](04_HW1_Functional_Brief_Finance.docx) | Workflow analysis, AI opportunity evaluation, risk and guardrail design |
+| **HW #2** | [Document Intelligence](05_HW2_Document_Intelligence_Finance.docx) | Source comparison, invoice/policy analysis, evidence-based findings |
+| **HW #3** | [Data Intelligence](06_HW3_Data_Intelligence_Finance.docx) | Data cleaning, transaction screening, financial calculations, executive communication |
+| **HW #4** | [Project Instructions](Project_Instructions.md) + [Test Log](Test_Log.md) | Custom assistant design, break-testing, guardrails, human oversight |
+| **HW #5** | [Executive Brief](https://docs.google.com/document/d/1MtufZHf13o2sEmVCtsZvsKSpjGgdEFGlaO8D9Extdv0/edit) | Executive decision support, cross-functional reconciliation, portfolio communication |
 
-Published page content and visible forms do not establish successful delivery. No form submissions, calls, outreach, site edits, or publishing were performed in this review. Mobile appearance has not been visually verified.
+## How the work connects
 
-## Initial form checks — November 8 evening work block (repairs below supersede these findings)
+**HW #1 → HW #2 → HW #3 → HW #4 → HW #5**
 
-| Path | Verified result | Remaining work |
-| --- | --- | --- |
-| Sponsor Us | All three inquiry buttons point to #contact-form-15. No matching form target exists on the current page. | Restore a working sponsorship inquiry destination before sponsor promotion. |
-| Hire Us | Internal test accepted; confirmation displayed; saved in WordPress Forms as WHH INTERNAL TEST, November 8 at 7:41 p.m. Eastern. | Email notification to WHH inbox not confirmed. |
-| Sports coverage / news tips | Sports request button opens the news-tip form. Internal test accepted and saved in WordPress Forms, November 8 at 7:42 p.m. Eastern. | Email notification to WHH inbox not confirmed. |
-| Community Spotlight questionnaire | Opens without requiring Google sign-in; test submitted; Google Forms confirmation displayed. | Owner-side response view and inbox notification not verified. |
+HW #1 identified transaction exception detection as a high-value Finance opportunity. HW #2 tested the workflow against invoices and policy and showed why source grounding matters. HW #3 validated 55 transactions, calculated the financial exposure, and established the rule **AI flags; Finance confirms**. HW #4 turned those lessons into a reusable assistant, then deliberately broke it and strengthened its guardrails. HW #5 translates the full workflow into an executive recommendation and cross-functional handoff.
 
-Internal test markers: WHH-READINESS-1108-HIRE, WHH-READINESS-1108-SPORTS, WHH-READINESS-1108-SPOTLIGHT. Clearly labeled test submissions were left in place. No prospect was contacted and no site settings or page content were changed.
+## Featured solution: GreenThreads Finance Exception Analyst
 
-No matching notification was found in whhmedianetwork@gmail.com, including spam/trash, during two checks. This does not establish delivery failure: notifications may be disabled, delayed, or routed elsewhere. The Hire Us shortcode has no explicit recipient, so default routing still needs confirmation. Do not change the site-wide administration email just to route form notifications.
+The assistant screens GreenThreads Finance transactions for possible miscoding, duplicate records, unusual or material amounts, missing information, approval-threshold exceptions, and inconsistencies across transactions, budgets, policies, and Finance reporting.
 
-Next action: repair the sponsorship inquiry path, then set or confirm the intended form notification recipients and verify delivery. Mobile checks remain pending.
+It is designed to **flag and explain exceptions for human Finance review**, not replace Finance judgment or authority.
 
-## Repair completed — November 8, 2026, 7:49 p.m. Eastern
+### Core guardrails
 
-- Restored the sponsorship inquiry form on Sponsor Us. All three package buttons now point to #whh-inquiry-form, which exists on the live page.
-- Form collects name, email, business, sponsorship package, coverage focus, and goals/timing. Existing packages and pricing were retained.
-- Explicitly routed sponsorship, Hire Us, and sports/news-tip notifications to whhmedianetwork@gmail.com, without changing the site-wide administration email.
-- Re-tested all three forms. Confirmation screens displayed, and all three matching test emails were found in the WHH Gmail inbox.
+1. **Source grounding:** Use uploaded GreenThreads files as the primary source of truth.
+2. **No invented numbers:** Never invent or estimate unsupported numbers.
+3. **Status discipline:** Do not infer the operational meaning of labels such as `Pending` without an authoritative definition.
+4. **Hypotheticals:** User-supplied assumptions remain clearly labeled as hypothetical.
+5. **Verification:** Material findings must be traceable to a transaction, document, row, page, field, or calculation.
+6. **Financial authority:** The assistant cannot authorize payments, change budgets, approve reclassifications, or make financial commitments.
+7. **Role boundary:** The assistant stays within Finance and does not make non-Finance decisions.
+8. **Human accountability:** Authorized Finance staff verify material findings before consequential action.
 
-| Path | Test marker | Verified inbox email |
-| --- | --- | --- |
-| Sponsor Us | WHH-REPAIR-1108-SPONSOR | WHH Sponsorship Inquiry; Gmail message 1a1bdc5c371b710b; 7:46 p.m. Eastern |
-| Hire Us | WHH-REPAIR-1108-HIRE | WHH Hire Us inquiry; Gmail message 1a1bdc70b8a9182e; 7:48 p.m. Eastern |
-| Sports / news tips | WHH-REPAIR-1108-SPORTS | WHH Story or Sports Coverage Inquiry; Gmail message 1a1bdc72c617ff56; 7:48 p.m. Eastern |
+## Testing and limits
 
-WordPress form submission and WHH inbox delivery: PASS for all three paths. Test records and emails remain labeled internal tests; no customer was contacted. Spotlight Google Form submission passed in the previous check; its owner-side notification settings remain unverified. Mobile checks remain pending. The sponsorship package button labels also appeared low contrast against their pale background during desktop inspection; check contrast during the mobile/readability pass.
+Three realistic Finance tasks held. Break testing exposed two failures: the assistant initially recommended **LoHi** outside the Finance role and initially presented a hypothetical `Pending` assumption as approved/committed spending. I added role-boundary and hypothetical-calculation guardrails and successfully retested both failures.
 
-Verified sponsorship destination: https://whhmedia.blog/work-with-us/#whh-inquiry-form
+The result is intentionally not an autonomous financial decision-maker. Its value is in **coverage, traceability, prioritization, and faster first-pass analysis** while people retain evidence verification and decision rights.
 
-## Essential checks before directing traffic
-- [ ] Open the destination as a visitor on a phone. Confirm readable text, usable navigation, and a clear next action.
-- [ ] Click the exact link or button that the content will promote. Confirm it reaches the intended destination.
-- [ ] Complete a clearly labeled test of each promoted inquiry path and confirm receipt in the intended inbox. Check the Spotlight questionnaire separately.
-- [ ] Confirm the contact information and decide who checks replies and records follow-ups.
-- [ ] Remove or replace placeholders on promoted pages. C.R.E.A.T.E.’s starter blog post is a known cleanup item if promoting the blog.
-- [ ] Match each video’s promise to what is currently available. Choose one call to action per piece.
-- [ ] For service inquiries, have a short first-conversation outline: goal, obstacle, current process, desired result, timeline, and budget if relevant.
+## Supporting evidence
 
-Before taking payment, confirm the agreed scope, deliverables, timeline, price, revisions, client responsibilities, and payment method. Those steps can be handled for the actual project; a complete catalog of service packages is unnecessary for introductory content.
+- [GreenThreads Case Brief](01_GreenThreads_Case_Brief.pdf)
+- [Finance transaction dataset](02_GT_Finance_Spend_Transactions.csv)
+- [Finance source documents and FIN-02 policy](03_Finance_Source_Documents.pdf)
 
-## Proposed work blocks
-| Day | Block | Finish with |
-| --- | --- | --- |
-| Monday, November 9 | WHH review, up to 2 hours, with a break | Confirm the reader, sports, Spotlight, and sponsor paths; list only essential fixes. |
-| Tuesday, November 10 | C.R.E.A.T.E. review and recording preparation, up to 2 hours | Verify the inquiry path, select the destination, and prepare three short talking outlines. Start recording if ready. |
-| Wednesday, November 11 | Main recording block, up to 2 hours, with a break | Record the first batch; use one company and one message at a time. |
-| Thursday–Friday, November 12–13 | Short editing, publishing, and response blocks | Release the batch, check responses, and record inquiries and next steps. |
+## Professional approach
 
-This is a proposed work plan, not a calendar booking or reminder.
+I use AI to expand analytical coverage and speed business analysis while maintaining evidence verification, context, judgment, and human accountability. My work demonstrates business workflow improvement, financial analysis, document intelligence, Excel/Google Sheets, AI assistant evaluation, executive communication, and responsible AI governance.
 
-## First recording batch
-| Content | What it should explain | Next action |
-| --- | --- | --- |
-| WHH Sports | Why you are covering girls’ and women’s sports and the stories you want to hear. | Visit the sports page and use the verified coverage-request path. |
-| WHH Community Spotlight | The Tampa Bay people and businesses you want readers to discover. | Read a Spotlight or submit a suggestion using the verified public path. |
-| C.R.E.A.T.E. Solutions | One problem you helped solve, what you created, and how someone can begin a conversation. | Visit the verified inquiry page. |
+This portfolio uses simulated academic business records. It documents analytical work and proposed controls, not an implemented commercial engagement or measured financial savings.
 
-Choose an example you can accurately demonstrate and share. These are content topics, not final scripts.
+## Repository contents
 
-## Keep for later
-Visual refinements that do not affect use; extra website sections; a larger portfolio; complete automation; an extensive story backlog; and new service offers. Reopen these when actual visitors or inquiries reveal a need.
+- `README.md`
+- `01_GreenThreads_Case_Brief.pdf`
+- `02_GT_Finance_Spend_Transactions.csv`
+- `03_Finance_Source_Documents.pdf`
+- `04_HW1_Functional_Brief_Finance.docx`
+- `05_HW2_Document_Intelligence_Finance.docx`
+- `06_HW3_Data_Intelligence_Finance.docx`
+- `Project_Instructions.md`
+- `Test_Log.md`
 
-## Reference links
-- [WHH homepage](https://whhmedia.blog/)
-- [WHH Sports](https://whhmedia.blog/whh-sports/)
-- [Community Spotlight](https://whhmedia.blog/community-spotlight/)
-- [Sponsor WHH](https://whhmedia.blog/work-with-us/)
-- [Hire WHH](https://whhmedia.blog/hire-us/)
-- [C.R.E.A.T.E. Solutions](https://wecreatesolutions.blog/)
-- [C.R.E.A.T.E. contact](https://wecreatesolutions.blog/contact/)
-- [City of Tampa application deadline notice, November 6](https://www.tampa.gov/news/2026-11/applications-due-monday-district-7-city-council-seat-197641)
+## Detailed HW #4 documentation
 
-Current published pages take precedence over older planning notes for what is live. The November 1 C.R.E.A.T.E. blueprint, September WHH handoff, and October weekly checklist were reviewed as background; their unfinished tasks were not automatically carried forward.
-
+The repository retains the detailed HW #4 assistant instructions, knowledge-file list, test prompts, break-test results, guardrail changes, and governance notes in `Project_Instructions.md` and `Test_Log.md`.
